@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UstaPlatform.App", "..\..\..\UstaPlatform.App\UstaPlatform.App.csproj", "{73FAB7CD-1001-046D-39E8-6D88B3B2ABB9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UstaPlatform.Domain", "..\..\..\UstaPlatform.Domain\UstaPlatform.Domain.csproj", "{0500CAC4-6177-EBC4-215D-37502E255E26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UstaPlatform.Infrastructure", "..\..\..\UstaPlatform.Infrastructure\UstaPlatform.Infrastructure.csproj", "{7DAA4B43-0798-14B1-EC35-6A880C898B0E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UstaPlatform.Pricing", "..\..\..\UstaPlatform.Pricing\UstaPlatform.Pricing.csproj", "{7C04CAEE-12FA-EBCA-6BC9-DC866F3819B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UstaPlatform.Rules.Default", "..\..\..\UstaPlatform.Rules.Default\UstaPlatform.Rules.Default.csproj", "{52893EAC-8C11-55F4-71ED-5E017F7771E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UstaPlatform.Rules.Indirim", "..\..\..\UstaPlatform.Rules.Indirim\UstaPlatform.Rules.Indirim.csproj", "{732F0F96-4769-8D72-445C-B7BB706080C4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73FAB7CD-1001-046D-39E8-6D88B3B2ABB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73FAB7CD-1001-046D-39E8-6D88B3B2ABB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73FAB7CD-1001-046D-39E8-6D88B3B2ABB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73FAB7CD-1001-046D-39E8-6D88B3B2ABB9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0500CAC4-6177-EBC4-215D-37502E255E26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0500CAC4-6177-EBC4-215D-37502E255E26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0500CAC4-6177-EBC4-215D-37502E255E26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0500CAC4-6177-EBC4-215D-37502E255E26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DAA4B43-0798-14B1-EC35-6A880C898B0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DAA4B43-0798-14B1-EC35-6A880C898B0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DAA4B43-0798-14B1-EC35-6A880C898B0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DAA4B43-0798-14B1-EC35-6A880C898B0E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C04CAEE-12FA-EBCA-6BC9-DC866F3819B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C04CAEE-12FA-EBCA-6BC9-DC866F3819B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C04CAEE-12FA-EBCA-6BC9-DC866F3819B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C04CAEE-12FA-EBCA-6BC9-DC866F3819B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52893EAC-8C11-55F4-71ED-5E017F7771E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52893EAC-8C11-55F4-71ED-5E017F7771E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52893EAC-8C11-55F4-71ED-5E017F7771E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52893EAC-8C11-55F4-71ED-5E017F7771E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{732F0F96-4769-8D72-445C-B7BB706080C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{732F0F96-4769-8D72-445C-B7BB706080C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{732F0F96-4769-8D72-445C-B7BB706080C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{732F0F96-4769-8D72-445C-B7BB706080C4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {88FAABB6-4F59-45E6-BB58-4AD281A103DE}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,11 @@
+# Visual Studio ve C# için
+*.suo
+*.user
+*.sln.docstates
+.vs/
+[Bb]in/
+[Oo]bj/
+
+# Kendi 'plugins' klasörümüzdeki DLL'leri yoksay
+# Kodu yüklüyoruz, derlenmiş DLL'leri değil.
+plugins/
